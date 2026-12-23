@@ -1,3 +1,7 @@
+---
+seo_title: "anyserial: Async Serial Port I/O for Python"
+---
+
 # anyserial
 
 Low-latency async serial I/O for Python, built on [AnyIO](https://anyio.readthedocs.io/).
